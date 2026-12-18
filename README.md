@@ -43,6 +43,9 @@ Para completar los créditos, edita `src/main/resources/creditos.xml`; los valor
 
 Paquete raíz `es.dam.persistencejourney`: `app`, `config`, `model/{entity,condition,enums}`, `view`, `controller`, `service`, `dao`, `persistence/{database,json,binary,xml}`, `exception`. Solo se crean los elementos de la fase en curso. Los tipos de escena y de efecto y los idiomas se modelan como entidades; `Caracteristica` es el único enum del modelo.
 
+## Esquema Base de Datos
+<img width="8230" height="4540" alt="esquema_DB" src="https://github.com/user-attachments/assets/39e875e1-5478-47c3-b728-5d5f651ce206" />
+
 ## Licencia
 
 MIT. Consulta el archivo [LICENSE](LICENSE).
